@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 353110f37195deb48afc4edefef15224
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6022241153831808323
+    second: PoliticianAngry_0
+  - first:
+      213: -5799690700309823719
+    second: PoliticianAngry_1
+  - first:
+      213: 8408305341753213070
+    second: PoliticianAngry_2
+  - first:
+      213: 6550249437732041155
+    second: PoliticianAngry_3
+  - first:
+      213: 4995937155452669332
+    second: PoliticianAngry_4
+  - first:
+      213: -8909076349206160247
+    second: PoliticianAngry_5
+  - first:
+      213: 2941270759180327301
+    second: PoliticianAngry_6
+  - first:
+      213: -8661057848715423250
+    second: PoliticianAngry_7
+  - first:
+      213: 3041570151863425539
+    second: PoliticianAngry_8
+  - first:
+      213: 4672810867882514527
+    second: PoliticianAngry_9
+  - first:
+      213: 5377207198918613263
+    second: PoliticianAngry_10
+  - first:
+      213: -7487621335449606694
+    second: PoliticianAngry_11
+  - first:
+      213: 495775281412106938
+    second: PoliticianAngry_12
+  - first:
+      213: 7572458520562238218
+    second: PoliticianAngry_13
+  - first:
+      213: 8103649887524730286
+    second: PoliticianAngry_14
+  - first:
+      213: 6011688772548271011
+    second: PoliticianAngry_15
+  - first:
+      213: -2084252306037115922
+    second: PoliticianAngry_16
+  - first:
+      213: 7640231857052288381
+    second: PoliticianAngry_17
+  - first:
+      213: -2562650594383668224
+    second: PoliticianAngry_18
+  - first:
+      213: 3661194099710879116
+    second: PoliticianAngry_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PoliticianAngry_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d22e51c6c439350800000000000000
+      internalID: 6022241153831808323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_1
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1926
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f75e0490c538fa0800000000000000
+      internalID: -5799690700309823719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1854
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e804832c82d40b470800000000000000
+      internalID: 8408305341753213070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_3
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1877
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1783ea82927ea50800000000000000
+      internalID: 6550249437732041155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_4
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1877
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d8eee8f52255540800000000000000
+      internalID: 4995937155452669332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_5
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1854
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c9bb0434a9c5480800000000000000
+      internalID: -8909076349206160247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_6
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1835
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589df250c2e71d820800000000000000
+      internalID: 2941270759180327301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_7
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1827
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1553c56cdbdc780800000000000000
+      internalID: -8661057848715423250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_8
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1832
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a104d20f3d53a20800000000000000
+      internalID: 3041570151863425539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1824
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58d8ba0ab829d040800000000000000
+      internalID: 4672810867882514527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1819
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09973f257daf9a40800000000000000
+      internalID: 5377207198918613263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_11
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1822
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5e3e70110a61890800000000000000
+      internalID: -7487621335449606694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1813
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abaecf0edf851e600800000000000000
+      internalID: 495775281412106938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_13
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1810
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a030e7267e6c61960800000000000000
+      internalID: 7572458520562238218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 313
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5bb0243a2f57070800000000000000
+      internalID: 8103649887524730286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 85
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab91fb561fcd6350800000000000000
+      internalID: 6011688772548271011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_16
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 81
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee37e5c029f3313e0800000000000000
+      internalID: -2084252306037115922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d758931f46e870a60800000000000000
+      internalID: 7640231857052288381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_18
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c5156acd2af6cd0800000000000000
+      internalID: -2562650594383668224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianAngry_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 41
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85e507c2ac2fc230800000000000000
+      internalID: 3661194099710879116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PoliticianAngry_0: 6022241153831808323
+      PoliticianAngry_1: -5799690700309823719
+      PoliticianAngry_10: 5377207198918613263
+      PoliticianAngry_11: -7487621335449606694
+      PoliticianAngry_12: 495775281412106938
+      PoliticianAngry_13: 7572458520562238218
+      PoliticianAngry_14: 8103649887524730286
+      PoliticianAngry_15: 6011688772548271011
+      PoliticianAngry_16: -2084252306037115922
+      PoliticianAngry_17: 7640231857052288381
+      PoliticianAngry_18: -2562650594383668224
+      PoliticianAngry_19: 3661194099710879116
+      PoliticianAngry_2: 8408305341753213070
+      PoliticianAngry_3: 6550249437732041155
+      PoliticianAngry_4: 4995937155452669332
+      PoliticianAngry_5: -8909076349206160247
+      PoliticianAngry_6: 2941270759180327301
+      PoliticianAngry_7: -8661057848715423250
+      PoliticianAngry_8: 3041570151863425539
+      PoliticianAngry_9: 4672810867882514527
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

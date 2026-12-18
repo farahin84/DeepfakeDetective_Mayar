@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: d14920a134059c8478e1359967ef8fb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6828758929907114345
+    second: neutral_police_0
+  - first:
+      213: -2410429953721133321
+    second: neutral_police_1
+  - first:
+      213: 2465431722803852363
+    second: neutral_police_2
+  - first:
+      213: -8804875873352737080
+    second: neutral_police_3
+  - first:
+      213: 5435263820419387483
+    second: neutral_police_4
+  - first:
+      213: -3451352878012857044
+    second: neutral_police_5
+  - first:
+      213: -8117904874187544350
+    second: neutral_police_6
+  - first:
+      213: -4879341974663952214
+    second: neutral_police_7
+  - first:
+      213: 5811092003099917756
+    second: neutral_police_8
+  - first:
+      213: -1583375747543592326
+    second: neutral_police_9
+  - first:
+      213: 8728819808697592476
+    second: neutral_police_10
+  - first:
+      213: -7086170152818487271
+    second: neutral_police_11
+  - first:
+      213: 4104469357679986865
+    second: neutral_police_12
+  - first:
+      213: -2661063260014088056
+    second: neutral_police_13
+  - first:
+      213: -5985295270162853704
+    second: neutral_police_14
+  - first:
+      213: -2685460940011371343
+    second: neutral_police_15
+  - first:
+      213: -2844702009212824241
+    second: neutral_police_16
+  - first:
+      213: 6321689265313853633
+    second: neutral_police_17
+  - first:
+      213: -4762708559572723526
+    second: neutral_police_18
+  - first:
+      213: 7508497397133083249
+    second: neutral_police_19
+  - first:
+      213: -2959057152620920298
+    second: neutral_police_20
+  - first:
+      213: 8431798582735910123
+    second: neutral_police_21
+  - first:
+      213: -4206146761859208975
+    second: neutral_police_22
+  - first:
+      213: -6203722330135693621
+    second: neutral_police_23
+  - first:
+      213: -6620079648851878997
+    second: neutral_police_24
+  - first:
+      213: 1570447450502948417
+    second: neutral_police_25
+  - first:
+      213: 3491924110153849744
+    second: neutral_police_26
+  - first:
+      213: 4959882886578643910
+    second: neutral_police_27
+  - first:
+      213: 8371361847228102881
+    second: neutral_police_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: neutral_police_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2047
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961e3e10110a4ce50800000000000000
+      internalID: 6828758929907114345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1985
+        width: 21
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f69d746abe6c8ed0800000000000000
+      internalID: -2410429953721133321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 2034
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44f3b7e619f63220800000000000000
+      internalID: 2465431722803852363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_3
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 2032
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce176d1b0ccec580800000000000000
+      internalID: -8804875873352737080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_4
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 2042
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5051acb5afed6b40800000000000000
+      internalID: 5435263820419387483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_5
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 2036
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25858fe7d45a10d0800000000000000
+      internalID: -3451352878012857044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_6
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 2042
+        width: 21
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8a3a50788675f80800000000000000
+      internalID: -8117904874187544350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_7
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 2036
+        width: 42
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8808e6358194cb0800000000000000
+      internalID: -4879341974663952214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_8
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 2004
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd32e9636525a050800000000000000
+      internalID: 5811092003099917756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_9
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 2000
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7212bd8528b60ae0800000000000000
+      internalID: -1583375747543592326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_10
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1444
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a20d56e5ff22970800000000000000
+      internalID: 8728819808697592476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_11
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 616
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91057474acdd8ad90800000000000000
+      internalID: -7086170152818487271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_12
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 611
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8cdf7622106f830800000000000000
+      internalID: 4104469357679986865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 609
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880740e5011021bd0800000000000000
+      internalID: -2661063260014088056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_14
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 577
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b01e1ac9a5ffeca0800000000000000
+      internalID: -5985295270162853704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_15
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 599
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b48f64d0835bbad0800000000000000
+      internalID: -2685460940011371343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 579
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45970138969588d0800000000000000
+      internalID: -2844702009212824241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_17
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 582
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0be6f94e62bb750800000000000000
+      internalID: 6321689265313853633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_18
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 580
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab894f98cc577edb0800000000000000
+      internalID: -4762708559572723526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_19
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 582
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1720019d99a833860800000000000000
+      internalID: 7508497397133083249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 549
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61283fb82315fe6d0800000000000000
+      internalID: -2959057152620920298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_21
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 561
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4bd9d2324c30570800000000000000
+      internalID: 8431798582735910123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_22
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 554
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8e8322ec3c0a5c0800000000000000
+      internalID: -4206146761859208975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_23
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 548
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc67a13d863f7e9a0800000000000000
+      internalID: -6203722330135693621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 533
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab146152a0c024a0800000000000000
+      internalID: -6620079648851878997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_25
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 533
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14665a9b2a95bc510800000000000000
+      internalID: 1570447450502948417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_26
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 534
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b97582a7ec57030800000000000000
+      internalID: 3491924110153849744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_27
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 536
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c32f0ee43b05d440800000000000000
+      internalID: 4959882886578643910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: neutral_police_28
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 511
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8f9462f3d0d2470800000000000000
+      internalID: 8371361847228102881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      neutral_police_0: 6828758929907114345
+      neutral_police_1: -2410429953721133321
+      neutral_police_10: 8728819808697592476
+      neutral_police_11: -7086170152818487271
+      neutral_police_12: 4104469357679986865
+      neutral_police_13: -2661063260014088056
+      neutral_police_14: -5985295270162853704
+      neutral_police_15: -2685460940011371343
+      neutral_police_16: -2844702009212824241
+      neutral_police_17: 6321689265313853633
+      neutral_police_18: -4762708559572723526
+      neutral_police_19: 7508497397133083249
+      neutral_police_2: 2465431722803852363
+      neutral_police_20: -2959057152620920298
+      neutral_police_21: 8431798582735910123
+      neutral_police_22: -4206146761859208975
+      neutral_police_23: -6203722330135693621
+      neutral_police_24: -6620079648851878997
+      neutral_police_25: 1570447450502948417
+      neutral_police_26: 3491924110153849744
+      neutral_police_27: 4959882886578643910
+      neutral_police_28: 8371361847228102881
+      neutral_police_3: -8804875873352737080
+      neutral_police_4: 5435263820419387483
+      neutral_police_5: -3451352878012857044
+      neutral_police_6: -8117904874187544350
+      neutral_police_7: -4879341974663952214
+      neutral_police_8: 5811092003099917756
+      neutral_police_9: -1583375747543592326
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1924 @@
+fileFormatVersion: 2
+guid: 041ccf4cac8d21c4485a9829154230e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8630164166953011594
+    second: Neutral_Maya_0
+  - first:
+      213: 7953479834208723315
+    second: Neutral_Maya_1
+  - first:
+      213: 3776778132899026027
+    second: Neutral_Maya_2
+  - first:
+      213: -8361127778499762277
+    second: Neutral_Maya_3
+  - first:
+      213: 7239911757620234830
+    second: Neutral_Maya_4
+  - first:
+      213: -2879735092896776015
+    second: Neutral_Maya_5
+  - first:
+      213: -1130601289018523807
+    second: Neutral_Maya_6
+  - first:
+      213: -7341920841139600035
+    second: Neutral_Maya_7
+  - first:
+      213: -5793496485798694448
+    second: Neutral_Maya_8
+  - first:
+      213: 1282291230391063938
+    second: Neutral_Maya_9
+  - first:
+      213: 5324476006369305979
+    second: Neutral_Maya_10
+  - first:
+      213: -3696658116261695084
+    second: Neutral_Maya_11
+  - first:
+      213: 2199276829030287836
+    second: Neutral_Maya_12
+  - first:
+      213: -3264832801507032730
+    second: Neutral_Maya_13
+  - first:
+      213: 3136758105669706975
+    second: Neutral_Maya_14
+  - first:
+      213: 1364812034298689187
+    second: Neutral_Maya_15
+  - first:
+      213: -3544432991743324265
+    second: Neutral_Maya_16
+  - first:
+      213: 4718266453176923223
+    second: Neutral_Maya_17
+  - first:
+      213: -6821253613761906541
+    second: Neutral_Maya_18
+  - first:
+      213: 326598716684130809
+    second: Neutral_Maya_19
+  - first:
+      213: -8227624991462803923
+    second: Neutral_Maya_20
+  - first:
+      213: -2019690771636640783
+    second: Neutral_Maya_21
+  - first:
+      213: 824043046795303741
+    second: Neutral_Maya_22
+  - first:
+      213: 575782136673455118
+    second: Neutral_Maya_23
+  - first:
+      213: 3858930909217050089
+    second: Neutral_Maya_24
+  - first:
+      213: -6033099441032187308
+    second: Neutral_Maya_25
+  - first:
+      213: -2173580958384843632
+    second: Neutral_Maya_26
+  - first:
+      213: 3641356615774052197
+    second: Neutral_Maya_27
+  - first:
+      213: -3499069485095001928
+    second: Neutral_Maya_28
+  - first:
+      213: 340382933564066215
+    second: Neutral_Maya_29
+  - first:
+      213: 4939388542206314836
+    second: Neutral_Maya_30
+  - first:
+      213: -5685431386908503366
+    second: Neutral_Maya_31
+  - first:
+      213: -4866052118325711497
+    second: Neutral_Maya_32
+  - first:
+      213: -1372191388864650153
+    second: Neutral_Maya_33
+  - first:
+      213: -6851532748230155174
+    second: Neutral_Maya_34
+  - first:
+      213: -166490979020375592
+    second: Neutral_Maya_35
+  - first:
+      213: -2156304210625642125
+    second: Neutral_Maya_36
+  - first:
+      213: 6584428104696662302
+    second: Neutral_Maya_37
+  - first:
+      213: 2767249094394163960
+    second: Neutral_Maya_38
+  - first:
+      213: -2347923497552424263
+    second: Neutral_Maya_39
+  - first:
+      213: -6621410394957430381
+    second: Neutral_Maya_40
+  - first:
+      213: 2814935523471175125
+    second: Neutral_Maya_41
+  - first:
+      213: 1301004299762206629
+    second: Neutral_Maya_42
+  - first:
+      213: -9034325534429565873
+    second: Neutral_Maya_43
+  - first:
+      213: 775335767322672554
+    second: Neutral_Maya_44
+  - first:
+      213: -4365091754393890200
+    second: Neutral_Maya_45
+  - first:
+      213: -7652844009174846863
+    second: Neutral_Maya_46
+  - first:
+      213: -6214225404129115472
+    second: Neutral_Maya_47
+  - first:
+      213: 6097984126506685425
+    second: Neutral_Maya_48
+  - first:
+      213: 3454042143432438293
+    second: Neutral_Maya_49
+  - first:
+      213: 8413680729956434013
+    second: Neutral_Maya_50
+  - first:
+      213: -5848989316273577631
+    second: Neutral_Maya_51
+  - first:
+      213: 7573604511127461995
+    second: Neutral_Maya_52
+  - first:
+      213: -954330694441752549
+    second: Neutral_Maya_53
+  - first:
+      213: -1477257835856372066
+    second: Neutral_Maya_54
+  - first:
+      213: 6440732556623647956
+    second: Neutral_Maya_55
+  - first:
+      213: 3447185862597766113
+    second: Neutral_Maya_56
+  - first:
+      213: -4613189234216372568
+    second: Neutral_Maya_57
+  - first:
+      213: -4552826700688961276
+    second: Neutral_Maya_58
+  - first:
+      213: -4662793605042994614
+    second: Neutral_Maya_59
+  - first:
+      213: -21871330786951975
+    second: Neutral_Maya_60
+  - first:
+      213: 682650352494333715
+    second: Neutral_Maya_61
+  - first:
+      213: -2355541755496208588
+    second: Neutral_Maya_62
+  - first:
+      213: -5122525456415611169
+    second: Neutral_Maya_63
+  - first:
+      213: -5752633176679928085
+    second: Neutral_Maya_64
+  - first:
+      213: -7191291930962032841
+    second: Neutral_Maya_65
+  - first:
+      213: -8428303987061639450
+    second: Neutral_Maya_66
+  - first:
+      213: 8492461310189360179
+    second: Neutral_Maya_67
+  - first:
+      213: -1204872713177914429
+    second: Neutral_Maya_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neutral_Maya_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676f57b2a6f7b3880800000000000000
+      internalID: -8630164166953011594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1808
+        width: 159
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3716e3615cf606e60800000000000000
+      internalID: 7953479834208723315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_2
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 2015
+        width: 259
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64d8ee93bfc96430800000000000000
+      internalID: 3776778132899026027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_3
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 2013
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97eed8a59e47fb80800000000000000
+      internalID: -8361127778499762277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_4
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 2011
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ac0268265597460800000000000000
+      internalID: 7239911757620234830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 373
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b049a4c0302908d0800000000000000
+      internalID: -2879735092896776015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 319
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16fb3792e1c4f40f0800000000000000
+      internalID: -1130601289018523807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_7
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 326
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5546d6e4e14c1a90800000000000000
+      internalID: -7341920841139600035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_8
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 322
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1be7434ad599fa0800000000000000
+      internalID: -5793496485798694448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_9
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 324
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285de06841d9bc110800000000000000
+      internalID: 1282291230391063938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_10
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 313
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75abbea7b654e940800000000000000
+      internalID: 5324476006369305979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_11
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 305
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491382c6705d2bcc0800000000000000
+      internalID: -3696658116261695084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_12
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 308
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9091daf96658e10800000000000000
+      internalID: 2199276829030287836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_13
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 309
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66141276ddbf0b2d0800000000000000
+      internalID: -3264832801507032730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_14
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 313
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd425cab0e0088b20800000000000000
+      internalID: 3136758105669706975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_15
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a63d896059c0f210800000000000000
+      internalID: 1364812034298689187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_16
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 302
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79fc6f429f4afcec0800000000000000
+      internalID: -3544432991743324265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_17
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 297
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754b0493756aa7140800000000000000
+      internalID: 4718266453176923223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_18
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 299
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3983fd49af90651a0800000000000000
+      internalID: -6821253613761906541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_19
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 297
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f95e0c6dcf488400800000000000000
+      internalID: 326598716684130809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_20
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26bbbe79aa91dd80800000000000000
+      internalID: -8227624991462803923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_21
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 291
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3a678a1fd98f3e0800000000000000
+      internalID: -2019690771636640783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_22
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 290
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b5ddbf8c69f6b00800000000000000
+      internalID: 824043046795303741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_23
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 296
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ccf6c7dc69df700800000000000000
+      internalID: 575782136673455118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_24
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 291
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed48a8673dad8530800000000000000
+      internalID: 3858930909217050089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_25
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 279
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4523baae500264ca0800000000000000
+      internalID: -6033099441032187308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_26
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 277
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0941bec62a3e5d1e0800000000000000
+      internalID: -2173580958384843632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_27
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 277
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f1bbf9c82b88230800000000000000
+      internalID: 3641356615774052197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_28
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 262
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0e08897dec07fc0800000000000000
+      internalID: -3499069485095001928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_29
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 268
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a901b2897849b400800000000000000
+      internalID: 340382933564066215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_30
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 269
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45987d985bb3c8440800000000000000
+      internalID: 4939388542206314836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_31
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 268
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2567cb64a4911b0800000000000000
+      internalID: -5685431386908503366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 260
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77da8ac316f487cb0800000000000000
+      internalID: -4866052118325711497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_33
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 260
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7546fd6b33ff4fce0800000000000000
+      internalID: -1372191388864650153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_34
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 260
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5429c634477ae0a0800000000000000
+      internalID: -6851532748230155174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_35
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 257
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9fe21365180bdf0800000000000000
+      internalID: -166490979020375592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_36
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 258
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371caf9beb44312e0800000000000000
+      internalID: -2156304210625642125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_37
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 262
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e190b85b976906b50800000000000000
+      internalID: 6584428104696662302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_38
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 256
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2b26cc36e376620800000000000000
+      internalID: 2767249094394163960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_39
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 256
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b25890d4008a6fd0800000000000000
+      internalID: -2347923497552424263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_40
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 240
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391cb78d3560c14a0800000000000000
+      internalID: -6621410394957430381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_41
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 246
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dda026c1f8a01720800000000000000
+      internalID: 2814935523471175125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_42
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 245
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7059284881e0210800000000000000
+      internalID: 1301004299762206629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_43
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 244
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ca517dac0af9280800000000000000
+      internalID: -9034325534429565873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_44
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 250
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad3ce0c5cb82ca00800000000000000
+      internalID: 775335767322672554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_45
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 241
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8629d573d241c63c0800000000000000
+      internalID: -4365091754393890200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_46
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 244
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17238af8be2abc590800000000000000
+      internalID: -7652844009174846863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_47
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 250
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b20da85be2a2c9a0800000000000000
+      internalID: -6214225404129115472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_48
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 240
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3d66a214460a450800000000000000
+      internalID: 6097984126506685425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 175
+        width: 61
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512f48677093fef20800000000000000
+      internalID: 3454042143432438293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_50
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 237
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d504a9adb0663c470800000000000000
+      internalID: 8413680729956434013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_51
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 228
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1616574c43734dea0800000000000000
+      internalID: -5848989316273577631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_52
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 229
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b606c0b1d29da1960800000000000000
+      internalID: 7573604511127461995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_53
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 235
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b182c872a4981c2f0800000000000000
+      internalID: -954330694441752549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_54
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 216
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e5e1c33d9bf7be0800000000000000
+      internalID: -1477257835856372066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_55
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 227
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d498d2c224126950800000000000000
+      internalID: 6440732556623647956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_56
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 194
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb63ee274dd6df20800000000000000
+      internalID: 3447185862597766113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_57
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 188
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a670ec45d8aaffb0800000000000000
+      internalID: -4613189234216372568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 170
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4015585dc3c11d0c0800000000000000
+      internalID: -4552826700688961276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_59
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 182
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a420376bbed6a4fb0800000000000000
+      internalID: -4662793605042994614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_60
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 164
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcbda9f32c42bff0800000000000000
+      internalID: -21871330786951975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_61
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 158
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f4836f0e2497900800000000000000
+      internalID: 682650352494333715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_62
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 164
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4376c0ae04f6f4fd0800000000000000
+      internalID: -2355541755496208588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_63
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 170
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6a379dc3229e8b0800000000000000
+      internalID: -5122525456415611169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_64
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 174
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beeadd4ca9a8a20b0800000000000000
+      internalID: -5752633176679928085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_65
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 165
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73700e20716633c90800000000000000
+      internalID: -7191291930962032841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_66
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 165
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6be28cd26a80b80800000000000000
+      internalID: -8428303987061639450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_67
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 164
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334d59e01984bd570800000000000000
+      internalID: 8492461310189360179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neutral_Maya_68
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 143
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3287ba6ae674fe0800000000000000
+      internalID: -1204872713177914429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neutral_Maya_0: -8630164166953011594
+      Neutral_Maya_1: 7953479834208723315
+      Neutral_Maya_10: 5324476006369305979
+      Neutral_Maya_11: -3696658116261695084
+      Neutral_Maya_12: 2199276829030287836
+      Neutral_Maya_13: -3264832801507032730
+      Neutral_Maya_14: 3136758105669706975
+      Neutral_Maya_15: 1364812034298689187
+      Neutral_Maya_16: -3544432991743324265
+      Neutral_Maya_17: 4718266453176923223
+      Neutral_Maya_18: -6821253613761906541
+      Neutral_Maya_19: 326598716684130809
+      Neutral_Maya_2: 3776778132899026027
+      Neutral_Maya_20: -8227624991462803923
+      Neutral_Maya_21: -2019690771636640783
+      Neutral_Maya_22: 824043046795303741
+      Neutral_Maya_23: 575782136673455118
+      Neutral_Maya_24: 3858930909217050089
+      Neutral_Maya_25: -6033099441032187308
+      Neutral_Maya_26: -2173580958384843632
+      Neutral_Maya_27: 3641356615774052197
+      Neutral_Maya_28: -3499069485095001928
+      Neutral_Maya_29: 340382933564066215
+      Neutral_Maya_3: -8361127778499762277
+      Neutral_Maya_30: 4939388542206314836
+      Neutral_Maya_31: -5685431386908503366
+      Neutral_Maya_32: -4866052118325711497
+      Neutral_Maya_33: -1372191388864650153
+      Neutral_Maya_34: -6851532748230155174
+      Neutral_Maya_35: -166490979020375592
+      Neutral_Maya_36: -2156304210625642125
+      Neutral_Maya_37: 6584428104696662302
+      Neutral_Maya_38: 2767249094394163960
+      Neutral_Maya_39: -2347923497552424263
+      Neutral_Maya_4: 7239911757620234830
+      Neutral_Maya_40: -6621410394957430381
+      Neutral_Maya_41: 2814935523471175125
+      Neutral_Maya_42: 1301004299762206629
+      Neutral_Maya_43: -9034325534429565873
+      Neutral_Maya_44: 775335767322672554
+      Neutral_Maya_45: -4365091754393890200
+      Neutral_Maya_46: -7652844009174846863
+      Neutral_Maya_47: -6214225404129115472
+      Neutral_Maya_48: 6097984126506685425
+      Neutral_Maya_49: 3454042143432438293
+      Neutral_Maya_5: -2879735092896776015
+      Neutral_Maya_50: 8413680729956434013
+      Neutral_Maya_51: -5848989316273577631
+      Neutral_Maya_52: 7573604511127461995
+      Neutral_Maya_53: -954330694441752549
+      Neutral_Maya_54: -1477257835856372066
+      Neutral_Maya_55: 6440732556623647956
+      Neutral_Maya_56: 3447185862597766113
+      Neutral_Maya_57: -4613189234216372568
+      Neutral_Maya_58: -4552826700688961276
+      Neutral_Maya_59: -4662793605042994614
+      Neutral_Maya_6: -1130601289018523807
+      Neutral_Maya_60: -21871330786951975
+      Neutral_Maya_61: 682650352494333715
+      Neutral_Maya_62: -2355541755496208588
+      Neutral_Maya_63: -5122525456415611169
+      Neutral_Maya_64: -5752633176679928085
+      Neutral_Maya_65: -7191291930962032841
+      Neutral_Maya_66: -8428303987061639450
+      Neutral_Maya_67: 8492461310189360179
+      Neutral_Maya_68: -1204872713177914429
+      Neutral_Maya_7: -7341920841139600035
+      Neutral_Maya_8: -5793496485798694448
+      Neutral_Maya_9: 1282291230391063938
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

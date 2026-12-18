@@ -1,0 +1,2574 @@
+fileFormatVersion: 2
+guid: 2b3cc759ea2f517459e2419d747b0953
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8685062041129991549
+    second: shocked_police_0
+  - first:
+      213: -1232698637715805237
+    second: shocked_police_1
+  - first:
+      213: 887324081239032709
+    second: shocked_police_2
+  - first:
+      213: 4120630685487602957
+    second: shocked_police_3
+  - first:
+      213: 6226249145124122391
+    second: shocked_police_4
+  - first:
+      213: -248262596119427027
+    second: shocked_police_5
+  - first:
+      213: 3880558267918583943
+    second: shocked_police_6
+  - first:
+      213: -2489072164105725611
+    second: shocked_police_7
+  - first:
+      213: 5458102569072835354
+    second: shocked_police_8
+  - first:
+      213: 2920694500166117210
+    second: shocked_police_9
+  - first:
+      213: -3666451771458242920
+    second: shocked_police_10
+  - first:
+      213: -8639016268002579334
+    second: shocked_police_11
+  - first:
+      213: -1051788154202890757
+    second: shocked_police_12
+  - first:
+      213: -100052393388078774
+    second: shocked_police_13
+  - first:
+      213: -6067758088604224870
+    second: shocked_police_14
+  - first:
+      213: 7743109413296211779
+    second: shocked_police_15
+  - first:
+      213: -6129318423424894948
+    second: shocked_police_16
+  - first:
+      213: -5671549696836581331
+    second: shocked_police_17
+  - first:
+      213: -8522405240722865332
+    second: shocked_police_18
+  - first:
+      213: 8836621160988887310
+    second: shocked_police_19
+  - first:
+      213: -4583669017122025179
+    second: shocked_police_20
+  - first:
+      213: -1865801564467693058
+    second: shocked_police_21
+  - first:
+      213: 6561470173600796922
+    second: shocked_police_22
+  - first:
+      213: -6271414361897987667
+    second: shocked_police_23
+  - first:
+      213: 7762108602992319127
+    second: shocked_police_24
+  - first:
+      213: 1249031139821106999
+    second: shocked_police_25
+  - first:
+      213: -4278417080281593212
+    second: shocked_police_26
+  - first:
+      213: 520958978642170063
+    second: shocked_police_27
+  - first:
+      213: -8233358800665962125
+    second: shocked_police_28
+  - first:
+      213: 968383790987998613
+    second: shocked_police_29
+  - first:
+      213: 4463574247019810621
+    second: shocked_police_30
+  - first:
+      213: 7575903125926298982
+    second: shocked_police_31
+  - first:
+      213: 7041057120688679969
+    second: shocked_police_32
+  - first:
+      213: 1557347993285816743
+    second: shocked_police_33
+  - first:
+      213: 9041542370015762096
+    second: shocked_police_34
+  - first:
+      213: -1972066728279644023
+    second: shocked_police_35
+  - first:
+      213: -3088566792343233190
+    second: shocked_police_36
+  - first:
+      213: 941435991602029843
+    second: shocked_police_37
+  - first:
+      213: -7514211245810424740
+    second: shocked_police_38
+  - first:
+      213: 8894408932655316222
+    second: shocked_police_39
+  - first:
+      213: -1738697986492092319
+    second: shocked_police_40
+  - first:
+      213: -6391849827080680891
+    second: shocked_police_41
+  - first:
+      213: -1733434891099581284
+    second: shocked_police_42
+  - first:
+      213: 4372664744417761504
+    second: shocked_police_43
+  - first:
+      213: -6261992829721285169
+    second: shocked_police_44
+  - first:
+      213: -5141310715061475521
+    second: shocked_police_45
+  - first:
+      213: 8017039392858243521
+    second: shocked_police_46
+  - first:
+      213: -8949608346896463264
+    second: shocked_police_47
+  - first:
+      213: 6076055686668360390
+    second: shocked_police_48
+  - first:
+      213: 6153458282910789206
+    second: shocked_police_49
+  - first:
+      213: -6265254738435515849
+    second: shocked_police_50
+  - first:
+      213: 2776517926232683332
+    second: shocked_police_51
+  - first:
+      213: -6512547861240548262
+    second: shocked_police_52
+  - first:
+      213: -1240214484909648317
+    second: shocked_police_53
+  - first:
+      213: 224132174081030411
+    second: shocked_police_54
+  - first:
+      213: -5166986025305055946
+    second: shocked_police_55
+  - first:
+      213: 4754805640806801887
+    second: shocked_police_56
+  - first:
+      213: -8668152131373760350
+    second: shocked_police_57
+  - first:
+      213: -6064242641019450246
+    second: shocked_police_58
+  - first:
+      213: -2770142564479483802
+    second: shocked_police_59
+  - first:
+      213: 3477719147983302281
+    second: shocked_police_60
+  - first:
+      213: 5836221347781700855
+    second: shocked_police_61
+  - first:
+      213: 6877267492162323412
+    second: shocked_police_62
+  - first:
+      213: 7995301524679311293
+    second: shocked_police_63
+  - first:
+      213: -6727119504878409658
+    second: shocked_police_64
+  - first:
+      213: -4660659311876223507
+    second: shocked_police_65
+  - first:
+      213: -2786453214144758547
+    second: shocked_police_66
+  - first:
+      213: -5441424292671373454
+    second: shocked_police_67
+  - first:
+      213: 6957397901284799492
+    second: shocked_police_68
+  - first:
+      213: -5366823695318165935
+    second: shocked_police_69
+  - first:
+      213: 3610304000289788843
+    second: shocked_police_70
+  - first:
+      213: -4667265323981452192
+    second: shocked_police_71
+  - first:
+      213: -3132452973873837466
+    second: shocked_police_72
+  - first:
+      213: 6929708896767120158
+    second: shocked_police_73
+  - first:
+      213: -2893813783039882568
+    second: shocked_police_74
+  - first:
+      213: -1689952096534427928
+    second: shocked_police_75
+  - first:
+      213: 3881985065474620894
+    second: shocked_police_76
+  - first:
+      213: -893960082027856116
+    second: shocked_police_77
+  - first:
+      213: -1611037457687463224
+    second: shocked_police_78
+  - first:
+      213: -15244911087330610
+    second: shocked_police_79
+  - first:
+      213: -5510387113558636448
+    second: shocked_police_80
+  - first:
+      213: 2083773613000744306
+    second: shocked_police_81
+  - first:
+      213: -5712908636753410416
+    second: shocked_police_82
+  - first:
+      213: -8994700009102169019
+    second: shocked_police_83
+  - first:
+      213: 2627186766996366926
+    second: shocked_police_84
+  - first:
+      213: -2021083755705265176
+    second: shocked_police_85
+  - first:
+      213: 5135544955858594542
+    second: shocked_police_86
+  - first:
+      213: -7542736314016834049
+    second: shocked_police_87
+  - first:
+      213: 4423901683734919620
+    second: shocked_police_88
+  - first:
+      213: -1617481610349013390
+    second: shocked_police_89
+  - first:
+      213: -5397087897297802573
+    second: shocked_police_90
+  - first:
+      213: 6215142217114573796
+    second: shocked_police_91
+  - first:
+      213: 527858853352215897
+    second: shocked_police_92
+  - first:
+      213: -6092226267350463074
+    second: shocked_police_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shocked_police_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d38c539e9878870800000000000000
+      internalID: 8685062041129991549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_1
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 2040
+        width: 58
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb67dfbe1394eee0800000000000000
+      internalID: -1232698637715805237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_2
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 2033
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58307e6fc88605c00800000000000000
+      internalID: 887324081239032709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_3
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 2024
+        width: 54
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d1013c6cb6f2930800000000000000
+      internalID: 4120630685487602957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_4
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 2038
+        width: 100
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fe3320c94186650800000000000000
+      internalID: 6226249145124122391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_5
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 2035
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d280943fb7efd8cf0800000000000000
+      internalID: -248262596119427027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_6
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 2030
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7880e714f238ad530800000000000000
+      internalID: 3880558267918583943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_7
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 2039
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5595a2eed0a057dd0800000000000000
+      internalID: -2489072164105725611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_8
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 2012
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bbb394e531fbb40800000000000000
+      internalID: 5458102569072835354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_9
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 2030
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57a6d36c24688820800000000000000
+      internalID: 2920694500166117210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_10
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 2036
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89631202a852e1dc0800000000000000
+      internalID: -3666451771458242920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_11
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 2036
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ca2e8c97c0c1880800000000000000
+      internalID: -8639016268002579334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_12
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 2033
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdd5c11f3c4761f0800000000000000
+      internalID: -1051788154202890757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_13
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 2013
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a490d29d0ea8c9ef0800000000000000
+      internalID: -100052393388078774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_14
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 2036
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92fdb1ba2efacba0800000000000000
+      internalID: -6067758088604224870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_15
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 2033
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34701849cfc057b60800000000000000
+      internalID: 7743109413296211779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_16
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 1952
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1870805e5940faa0800000000000000
+      internalID: -6129318423424894948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_17
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 2025
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28c412999b9a41b0800000000000000
+      internalID: -5671549696836581331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_18
+      rect:
+        serializedVersion: 2
+        x: 1883
+        y: 2031
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4349c256955ab980800000000000000
+      internalID: -8522405240722865332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_19
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 2016
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e094173a02cf1aa70800000000000000
+      internalID: 8836621160988887310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_20
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 2018
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5215a7270598360c0800000000000000
+      internalID: -4583669017122025179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_21
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 2020
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9f880dc575b16e0800000000000000
+      internalID: -1865801564467693058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_22
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 2016
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0dbc5db560f0b50800000000000000
+      internalID: 6561470173600796922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_23
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 2020
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da199cf7dd577f8a0800000000000000
+      internalID: -6271414361897987667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_24
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 2019
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a5c5526ac88bb60800000000000000
+      internalID: 7762108602992319127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_25
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 2023
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737307a3433755110800000000000000
+      internalID: 1249031139821106999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_26
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 2022
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a0ad0655200a4c0800000000000000
+      internalID: -4278417080281593212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_27
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 2012
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc054805e61da3700800000000000000
+      internalID: 520958978642170063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_28
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 2016
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37918f10bcb3dbd80800000000000000
+      internalID: -8233358800665962125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_29
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 2010
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595f51c5de3607d00800000000000000
+      internalID: 968383790987998613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_30
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 2014
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f823ee02dc1fd30800000000000000
+      internalID: 4463574247019810621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_31
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 2009
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665cb9111c3032960800000000000000
+      internalID: 7575903125926298982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_32
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 2005
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c22e9652cd6b160800000000000000
+      internalID: 7041057120688679969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_33
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 2004
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1f77bafbfcc9510800000000000000
+      internalID: 1557347993285816743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_34
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 2006
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6de62a1e20a7d70800000000000000
+      internalID: 9041542370015762096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_35
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 2007
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988668352cfc1a4e0800000000000000
+      internalID: -1972066728279644023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_36
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 2004
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d5055cdd43325d0800000000000000
+      internalID: -3088566792343233190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_37
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 2000
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315e432eb07a01d00800000000000000
+      internalID: 941435991602029843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_38
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 2004
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5469361fa828b790800000000000000
+      internalID: -7514211245810424740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_39
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 2004
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc3bf5bcc94f6b70800000000000000
+      internalID: 8894408932655316222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_40
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 1989
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160b37fa467eed7e0800000000000000
+      internalID: -1738697986492092319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_41
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 1991
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ac63f92769b47a0800000000000000
+      internalID: -6391849827080680891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_42
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 1988
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94ddb2962a91f7e0800000000000000
+      internalID: -1733434891099581284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_43
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 1979
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e815ecea63deac30800000000000000
+      internalID: 4372664744417761504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_44
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 1985
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd6b66e2bee819a0800000000000000
+      internalID: -6261992829721285169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_45
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 1991
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37e9dcf42566a8b0800000000000000
+      internalID: -5141310715061475521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_46
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 1979
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c101a90ade324f60800000000000000
+      internalID: 8017039392858243521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_47
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 1984
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a8d5420aa9cc380800000000000000
+      internalID: -8949608346896463264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_48
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 1979
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca1c57647c725450800000000000000
+      internalID: 6076055686668360390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_49
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1858
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e2515b4b9756550800000000000000
+      internalID: 6153458282910789206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_50
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1840
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ad73892085d09a0800000000000000
+      internalID: -6265254738435515849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_51
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1835
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4437a91e75c288620800000000000000
+      internalID: 2776517926232683332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1802
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54f604a938ce95a0800000000000000
+      internalID: -6512547861240548262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_53
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1804
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3469aa53f7fd9cee0800000000000000
+      internalID: -1240214484909648317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_54
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1805
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09f5da56074c1300800000000000000
+      internalID: 224132174081030411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_55
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1786
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dd84af59d2b48b0800000000000000
+      internalID: -5166986025305055946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_56
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1778
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1205cc9867cf140800000000000000
+      internalID: 4754805640806801887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1760
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a00c66ff8984b780800000000000000
+      internalID: -8668152131373760350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_58
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1764
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c424e927b77dba0800000000000000
+      internalID: -6064242641019450246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_59
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1765
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660c203b30a7e89d0800000000000000
+      internalID: -2770142564479483802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_60
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1754
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e6e1ca327534030800000000000000
+      internalID: 3477719147983302281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_61
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1736
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc6419e46c6ef050800000000000000
+      internalID: 5836221347781700855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1722
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d34da7c856f07f50800000000000000
+      internalID: 6877267492162323412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_63
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1701
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf36a2306405fe60800000000000000
+      internalID: 7995301524679311293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_64
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1696
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648ee1eb37874a2a0800000000000000
+      internalID: -6727119504878409658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_65
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1710
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded40809c03025fb0800000000000000
+      internalID: -4660659311876223507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_66
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1684
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decf7a3a0978459d0800000000000000
+      internalID: -2786453214144758547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_67
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1684
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f342b8f6d2c74b0800000000000000
+      internalID: -5441424292671373454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_68
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1672
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404f0238784ad8060800000000000000
+      internalID: 6957397901284799492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 581
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1565964a8463585b0800000000000000
+      internalID: -5366823695318165935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_70
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 587
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3d17c2c506a1230800000000000000
+      internalID: 3610304000289788843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_71
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 571
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c46938aea8a3fb0800000000000000
+      internalID: -4667265323981452192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 546
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a42a0ed9a4784d0800000000000000
+      internalID: -3132452973873837466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_73
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 548
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e131ba4c6854b2060800000000000000
+      internalID: 6929708896767120158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_74
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 553
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba47c742bb17d7d0800000000000000
+      internalID: -2893813783039882568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_75
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 546
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e683ae95851c88e0800000000000000
+      internalID: -1689952096534427928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_76
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 550
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd7cf279d49fd530800000000000000
+      internalID: 3881985065474620894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_77
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 543
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fb953ba040893f0800000000000000
+      internalID: -893960082027856116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_78
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 545
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cab0b6c7f174a9e0800000000000000
+      internalID: -1611037457687463224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_79
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 528
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecad10a85d6d9cff0800000000000000
+      internalID: -15244911087330610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_80
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 535
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06882719d1c2783b0800000000000000
+      internalID: -5510387113558636448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_81
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 517
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ddd3b8f0d0bec10800000000000000
+      internalID: 2083773613000744306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_82
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 519
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0964d08fcdba7b0b0800000000000000
+      internalID: -5712908636753410416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_83
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 526
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c23486ff76c2380800000000000000
+      internalID: -8994700009102169019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 511
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46ec65f174a57420800000000000000
+      internalID: 2627186766996366926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_85
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 516
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e310e7480ba3f3e0800000000000000
+      internalID: -2021083755705265176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_86
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 511
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea20069dee154740800000000000000
+      internalID: 5135544955858594542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_87
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 511
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd56981941d25790800000000000000
+      internalID: -7542736314016834049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_88
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 500
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9b54c742bd46d30800000000000000
+      internalID: 4423901683734919620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_89
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 454
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2769b609b0d8d89e0800000000000000
+      internalID: -1617481610349013390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_90
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 405
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba21040721b915b0800000000000000
+      internalID: -5397087897297802573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_91
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 408
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebd5afcaee904650800000000000000
+      internalID: 6215142217114573796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_92
+      rect:
+        serializedVersion: 2
+        x: 2027
+        y: 396
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9559a9594d4535700800000000000000
+      internalID: 527858853352215897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shocked_police_93
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 389
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d8543ec70147ba0800000000000000
+      internalID: -6092226267350463074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shocked_police_0: 8685062041129991549
+      shocked_police_1: -1232698637715805237
+      shocked_police_10: -3666451771458242920
+      shocked_police_11: -8639016268002579334
+      shocked_police_12: -1051788154202890757
+      shocked_police_13: -100052393388078774
+      shocked_police_14: -6067758088604224870
+      shocked_police_15: 7743109413296211779
+      shocked_police_16: -6129318423424894948
+      shocked_police_17: -5671549696836581331
+      shocked_police_18: -8522405240722865332
+      shocked_police_19: 8836621160988887310
+      shocked_police_2: 887324081239032709
+      shocked_police_20: -4583669017122025179
+      shocked_police_21: -1865801564467693058
+      shocked_police_22: 6561470173600796922
+      shocked_police_23: -6271414361897987667
+      shocked_police_24: 7762108602992319127
+      shocked_police_25: 1249031139821106999
+      shocked_police_26: -4278417080281593212
+      shocked_police_27: 520958978642170063
+      shocked_police_28: -8233358800665962125
+      shocked_police_29: 968383790987998613
+      shocked_police_3: 4120630685487602957
+      shocked_police_30: 4463574247019810621
+      shocked_police_31: 7575903125926298982
+      shocked_police_32: 7041057120688679969
+      shocked_police_33: 1557347993285816743
+      shocked_police_34: 9041542370015762096
+      shocked_police_35: -1972066728279644023
+      shocked_police_36: -3088566792343233190
+      shocked_police_37: 941435991602029843
+      shocked_police_38: -7514211245810424740
+      shocked_police_39: 8894408932655316222
+      shocked_police_4: 6226249145124122391
+      shocked_police_40: -1738697986492092319
+      shocked_police_41: -6391849827080680891
+      shocked_police_42: -1733434891099581284
+      shocked_police_43: 4372664744417761504
+      shocked_police_44: -6261992829721285169
+      shocked_police_45: -5141310715061475521
+      shocked_police_46: 8017039392858243521
+      shocked_police_47: -8949608346896463264
+      shocked_police_48: 6076055686668360390
+      shocked_police_49: 6153458282910789206
+      shocked_police_5: -248262596119427027
+      shocked_police_50: -6265254738435515849
+      shocked_police_51: 2776517926232683332
+      shocked_police_52: -6512547861240548262
+      shocked_police_53: -1240214484909648317
+      shocked_police_54: 224132174081030411
+      shocked_police_55: -5166986025305055946
+      shocked_police_56: 4754805640806801887
+      shocked_police_57: -8668152131373760350
+      shocked_police_58: -6064242641019450246
+      shocked_police_59: -2770142564479483802
+      shocked_police_6: 3880558267918583943
+      shocked_police_60: 3477719147983302281
+      shocked_police_61: 5836221347781700855
+      shocked_police_62: 6877267492162323412
+      shocked_police_63: 7995301524679311293
+      shocked_police_64: -6727119504878409658
+      shocked_police_65: -4660659311876223507
+      shocked_police_66: -2786453214144758547
+      shocked_police_67: -5441424292671373454
+      shocked_police_68: 6957397901284799492
+      shocked_police_69: -5366823695318165935
+      shocked_police_7: -2489072164105725611
+      shocked_police_70: 3610304000289788843
+      shocked_police_71: -4667265323981452192
+      shocked_police_72: -3132452973873837466
+      shocked_police_73: 6929708896767120158
+      shocked_police_74: -2893813783039882568
+      shocked_police_75: -1689952096534427928
+      shocked_police_76: 3881985065474620894
+      shocked_police_77: -893960082027856116
+      shocked_police_78: -1611037457687463224
+      shocked_police_79: -15244911087330610
+      shocked_police_8: 5458102569072835354
+      shocked_police_80: -5510387113558636448
+      shocked_police_81: 2083773613000744306
+      shocked_police_82: -5712908636753410416
+      shocked_police_83: -8994700009102169019
+      shocked_police_84: 2627186766996366926
+      shocked_police_85: -2021083755705265176
+      shocked_police_86: 5135544955858594542
+      shocked_police_87: -7542736314016834049
+      shocked_police_88: 4423901683734919620
+      shocked_police_89: -1617481610349013390
+      shocked_police_9: 2920694500166117210
+      shocked_police_90: -5397087897297802573
+      shocked_police_91: 6215142217114573796
+      shocked_police_92: 527858853352215897
+      shocked_police_93: -6092226267350463074
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

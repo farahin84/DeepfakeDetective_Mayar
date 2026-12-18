@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 045f5873662c61e44a9565c263152b44
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1981991547365456546
+    second: PoliticianNervous_0
+  - first:
+      213: 8301973141268316937
+    second: PoliticianNervous_1
+  - first:
+      213: -4511347833931916505
+    second: PoliticianNervous_2
+  - first:
+      213: 6919144908768951266
+    second: PoliticianNervous_3
+  - first:
+      213: -5396585253225006528
+    second: PoliticianNervous_4
+  - first:
+      213: -5143042143326703884
+    second: PoliticianNervous_5
+  - first:
+      213: 3852573280155257000
+    second: PoliticianNervous_6
+  - first:
+      213: -7221877695002739514
+    second: PoliticianNervous_7
+  - first:
+      213: 9127382071540429364
+    second: PoliticianNervous_8
+  - first:
+      213: 5742361046140090682
+    second: PoliticianNervous_9
+  - first:
+      213: 3496911430490223730
+    second: PoliticianNervous_10
+  - first:
+      213: 4282337496509238607
+    second: PoliticianNervous_11
+  - first:
+      213: -4517650394023486559
+    second: PoliticianNervous_12
+  - first:
+      213: -963435605223356645
+    second: PoliticianNervous_13
+  - first:
+      213: -1277456551644453568
+    second: PoliticianNervous_14
+  - first:
+      213: 2950363751194583698
+    second: PoliticianNervous_15
+  - first:
+      213: -5057528111011179306
+    second: PoliticianNervous_16
+  - first:
+      213: -2924287891983562888
+    second: PoliticianNervous_17
+  - first:
+      213: 6469033483608592066
+    second: PoliticianNervous_18
+  - first:
+      213: -2286320195435305966
+    second: PoliticianNervous_19
+  - first:
+      213: 7803637055294565122
+    second: PoliticianNervous_20
+  - first:
+      213: 496285243710805567
+    second: PoliticianNervous_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PoliticianNervous_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2047
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa7b80bfc2718b10800000000000000
+      internalID: 1981991547365456546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_1
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 2031
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903c1241698863370800000000000000
+      internalID: 8301973141268316937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_2
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 2015
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b92441c097461c0800000000000000
+      internalID: -4511347833931916505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_3
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 703
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb30a4a2adb50060800000000000000
+      internalID: 6919144908768951266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_4
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 709
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a7965fd4a7b15b0800000000000000
+      internalID: -5396585253225006528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 703
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fee52e6b6e30a8b0800000000000000
+      internalID: -5143042143326703884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_6
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 674
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8c0da8cf6177530800000000000000
+      internalID: 3852573280155257000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_7
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 689
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc7b02ef7cb6cb90800000000000000
+      internalID: -7221877695002739514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 678
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432bf6792a9faae70800000000000000
+      internalID: 9127382071540429364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 670
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39783772f6f0bf40800000000000000
+      internalID: 5742361046140090682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_10
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 678
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2747f592b66878030800000000000000
+      internalID: 3496911430490223730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_11
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 639
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4dc4c7a34bed6b30800000000000000
+      internalID: 4282337496509238607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_12
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 618
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab93d4f6e41e41c0800000000000000
+      internalID: -4517650394023486559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_13
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 267
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17c2baeb6031a2f0800000000000000
+      internalID: -963435605223356645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 222
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045ac37d800954ee0800000000000000
+      internalID: -1277456551644453568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_15
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 229
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2926424333cc1f820800000000000000
+      internalID: 2950363751194583698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 222
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d450ad9afc00d9b0800000000000000
+      internalID: -5057528111011179306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 201
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8770851e7a7da67d0800000000000000
+      internalID: -2924287891983562888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_18
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 217
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce099ecdaf96c950800000000000000
+      internalID: 6469033483608592066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_19
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 191
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214e64c45eb5540e0800000000000000
+      internalID: -2286320195435305966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_20
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 193
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b68ec6e861c4c60800000000000000
+      internalID: 7803637055294565122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoliticianNervous_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 165
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3696aabcc823e600800000000000000
+      internalID: 496285243710805567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PoliticianNervous_0: 1981991547365456546
+      PoliticianNervous_1: 8301973141268316937
+      PoliticianNervous_10: 3496911430490223730
+      PoliticianNervous_11: 4282337496509238607
+      PoliticianNervous_12: -4517650394023486559
+      PoliticianNervous_13: -963435605223356645
+      PoliticianNervous_14: -1277456551644453568
+      PoliticianNervous_15: 2950363751194583698
+      PoliticianNervous_16: -5057528111011179306
+      PoliticianNervous_17: -2924287891983562888
+      PoliticianNervous_18: 6469033483608592066
+      PoliticianNervous_19: -2286320195435305966
+      PoliticianNervous_2: -4511347833931916505
+      PoliticianNervous_20: 7803637055294565122
+      PoliticianNervous_21: 496285243710805567
+      PoliticianNervous_3: 6919144908768951266
+      PoliticianNervous_4: -5396585253225006528
+      PoliticianNervous_5: -5143042143326703884
+      PoliticianNervous_6: 3852573280155257000
+      PoliticianNervous_7: -7221877695002739514
+      PoliticianNervous_8: 9127382071540429364
+      PoliticianNervous_9: 5742361046140090682
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

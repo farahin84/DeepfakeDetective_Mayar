@@ -1,0 +1,1326 @@
+fileFormatVersion: 2
+guid: e08b7b6c121faa34fb3b2ce6724a7b6d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1036517723110865729
+    second: cheeky_0
+  - first:
+      213: -8528628420426584104
+    second: cheeky_1
+  - first:
+      213: 246882771809155000
+    second: cheeky_2
+  - first:
+      213: -5080610616925988571
+    second: cheeky_3
+  - first:
+      213: -3018173249978762467
+    second: cheeky_4
+  - first:
+      213: 5656589568050716472
+    second: cheeky_5
+  - first:
+      213: -8234723368529327692
+    second: cheeky_6
+  - first:
+      213: -4447761260199615530
+    second: cheeky_7
+  - first:
+      213: -4813161907139066279
+    second: cheeky_8
+  - first:
+      213: -5830134624495772592
+    second: cheeky_9
+  - first:
+      213: 2594983910164077541
+    second: cheeky_10
+  - first:
+      213: -7037413120703949999
+    second: cheeky_11
+  - first:
+      213: 5364517803393477745
+    second: cheeky_12
+  - first:
+      213: -7777603846947393199
+    second: cheeky_13
+  - first:
+      213: -4577394680815987305
+    second: cheeky_14
+  - first:
+      213: -1547412932473991843
+    second: cheeky_15
+  - first:
+      213: 4553081646085347843
+    second: cheeky_16
+  - first:
+      213: 641759504449623988
+    second: cheeky_17
+  - first:
+      213: -7249288109198684365
+    second: cheeky_18
+  - first:
+      213: 3856798518556030346
+    second: cheeky_19
+  - first:
+      213: -1624576952294492841
+    second: cheeky_20
+  - first:
+      213: 7437578549168626312
+    second: cheeky_21
+  - first:
+      213: -5040400925841525281
+    second: cheeky_22
+  - first:
+      213: 2492781327010889179
+    second: cheeky_23
+  - first:
+      213: -3122233731348662027
+    second: cheeky_24
+  - first:
+      213: 7681877479629441086
+    second: cheeky_25
+  - first:
+      213: -5418735876168268508
+    second: cheeky_26
+  - first:
+      213: -7829129905599494844
+    second: cheeky_27
+  - first:
+      213: -8402431469961525005
+    second: cheeky_28
+  - first:
+      213: -4843459713463295481
+    second: cheeky_29
+  - first:
+      213: -2106101003178283353
+    second: cheeky_30
+  - first:
+      213: 5645977484539007519
+    second: cheeky_31
+  - first:
+      213: 81013174153887079
+    second: cheeky_32
+  - first:
+      213: -183314998981590360
+    second: cheeky_33
+  - first:
+      213: -703920337965877384
+    second: cheeky_34
+  - first:
+      213: -2920893071042648210
+    second: cheeky_35
+  - first:
+      213: 3839696189496926085
+    second: cheeky_36
+  - first:
+      213: 3083029960868439275
+    second: cheeky_37
+  - first:
+      213: 7958152864074240172
+    second: cheeky_38
+  - first:
+      213: -4543574689815871230
+    second: cheeky_39
+  - first:
+      213: 3362383119192967647
+    second: cheeky_40
+  - first:
+      213: -4318324873945969362
+    second: cheeky_41
+  - first:
+      213: 1061344340363226458
+    second: cheeky_42
+  - first:
+      213: -2563491078448342215
+    second: cheeky_43
+  - first:
+      213: -6051475183902027519
+    second: cheeky_44
+  - first:
+      213: -1048608261344471950
+    second: cheeky_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cheeky_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b7b61a063726e00800000000000000
+      internalID: 1036517723110865729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2007
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df2c2363a934a980800000000000000
+      internalID: -8528628420426584104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1416
+        width: 96
+        height: 632
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b739daa29a1d6300800000000000000
+      internalID: 246882771809155000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_3
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 2039
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5295c08ef8b0e79b0800000000000000
+      internalID: -5080610616925988571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_4
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 1812
+        width: 127
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1bfd6c8b6b4d16d0800000000000000
+      internalID: -3018173249978762467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_5
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 1904
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fd7d30e3e308e40800000000000000
+      internalID: 5656589568050716472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_6
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1716
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9833bc9b268bd80800000000000000
+      internalID: -8234723368529327692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1696
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3ee08f2b06642c0800000000000000
+      internalID: -4447761260199615530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_8
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1703
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956c8862fb6343db0800000000000000
+      internalID: -4813161907139066279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1689
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c593ac273371fa0800000000000000
+      internalID: -5830134624495772592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_10
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1685
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb1f231e1c330420800000000000000
+      internalID: 2594983910164077541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_11
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1620
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15394c27d06165e90800000000000000
+      internalID: -7037413120703949999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_12
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1619
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ce68e0588927a40800000000000000
+      internalID: 5364517803393477745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_13
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1587
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1513dfa3286601490800000000000000
+      internalID: -7777603846947393199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1567
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79553353ac3d970c0800000000000000
+      internalID: -4577394680815987305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_15
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1568
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5dca0fe22c768ae0800000000000000
+      internalID: -1547412932473991843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_16
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1522
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a944442abcf2f30800000000000000
+      internalID: 4553081646085347843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_17
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 888
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b753fd7edcf7e800800000000000000
+      internalID: 641759504449623988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_18
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 878
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fcfb08fda556b90800000000000000
+      internalID: -7249288109198684365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 842
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85f8c481d9168530800000000000000
+      internalID: 3856798518556030346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 839
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75533388ed75479e0800000000000000
+      internalID: -1624576952294492841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_21
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 102
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ad244d846973760800000000000000
+      internalID: 7437578549168626312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_22
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 95
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd57aa92016ec0ab0800000000000000
+      internalID: -5040400925841525281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_23
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 88
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddf53bd863289220800000000000000
+      internalID: 2492781327010889179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_24
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 81
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f87831b6f89ba4d0800000000000000
+      internalID: -3122233731348662027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_25
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 82
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38c26d0ed28b9a60800000000000000
+      internalID: 7681877479629441086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_26
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 73
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42543592e68ccc4b0800000000000000
+      internalID: -5418735876168268508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_27
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 72
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445ca54d4d7595390800000000000000
+      internalID: -7829129905599494844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_28
+      rect:
+        serializedVersion: 2
+        x: 1984
+        y: 78
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f841679811946b80800000000000000
+      internalID: -8402431469961525005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_29
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 72
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702ea176d0398ccb0800000000000000
+      internalID: -4843459713463295481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_30
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 76
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aee674db40a5c2e0800000000000000
+      internalID: -2106101003178283353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_31
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 69
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f121dc7cb9a8a5e40800000000000000
+      internalID: 5645977484539007519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_32
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 64
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76db19b7d01df1100800000000000000
+      internalID: 81013174153887079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_33
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 64
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a283bbcafbb47df0800000000000000
+      internalID: -183314998981590360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_34
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 68
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877fe51ae2c2b36f0800000000000000
+      internalID: -703920337965877384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_35
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 52
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e676a993a37e677d0800000000000000
+      internalID: -2920893071042648210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_36
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 53
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f926c3757594530800000000000000
+      internalID: 3839696189496926085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_37
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 51
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be423713a6f19ca20800000000000000
+      internalID: 3083029960868439275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_38
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 42
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca01763add9017e60800000000000000
+      internalID: 7958152864074240172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_39
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 36
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 201c11b74eaf1f0c0800000000000000
+      internalID: -4543574689815871230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_40
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 36
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9444ad1a599ae20800000000000000
+      internalID: 3362383119192967647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_41
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 36
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d87b7186a3214c0800000000000000
+      internalID: -4318324873945969362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_42
+      rect:
+        serializedVersion: 2
+        x: 1996
+        y: 18
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5da8b7ed07aabe00800000000000000
+      internalID: 1061344340363226458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_43
+      rect:
+        serializedVersion: 2
+        x: 2013
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b14343276ac6cd0800000000000000
+      internalID: -2563491078448342215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_44
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 8
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1019d60e167d40ca0800000000000000
+      internalID: -6051475183902027519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cheeky_45
+      rect:
+        serializedVersion: 2
+        x: 2034
+        y: 0
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274d50297589271f0800000000000000
+      internalID: -1048608261344471950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cheeky_0: 1036517723110865729
+      cheeky_1: -8528628420426584104
+      cheeky_10: 2594983910164077541
+      cheeky_11: -7037413120703949999
+      cheeky_12: 5364517803393477745
+      cheeky_13: -7777603846947393199
+      cheeky_14: -4577394680815987305
+      cheeky_15: -1547412932473991843
+      cheeky_16: 4553081646085347843
+      cheeky_17: 641759504449623988
+      cheeky_18: -7249288109198684365
+      cheeky_19: 3856798518556030346
+      cheeky_2: 246882771809155000
+      cheeky_20: -1624576952294492841
+      cheeky_21: 7437578549168626312
+      cheeky_22: -5040400925841525281
+      cheeky_23: 2492781327010889179
+      cheeky_24: -3122233731348662027
+      cheeky_25: 7681877479629441086
+      cheeky_26: -5418735876168268508
+      cheeky_27: -7829129905599494844
+      cheeky_28: -8402431469961525005
+      cheeky_29: -4843459713463295481
+      cheeky_3: -5080610616925988571
+      cheeky_30: -2106101003178283353
+      cheeky_31: 5645977484539007519
+      cheeky_32: 81013174153887079
+      cheeky_33: -183314998981590360
+      cheeky_34: -703920337965877384
+      cheeky_35: -2920893071042648210
+      cheeky_36: 3839696189496926085
+      cheeky_37: 3083029960868439275
+      cheeky_38: 7958152864074240172
+      cheeky_39: -4543574689815871230
+      cheeky_4: -3018173249978762467
+      cheeky_40: 3362383119192967647
+      cheeky_41: -4318324873945969362
+      cheeky_42: 1061344340363226458
+      cheeky_43: -2563491078448342215
+      cheeky_44: -6051475183902027519
+      cheeky_45: -1048608261344471950
+      cheeky_5: 5656589568050716472
+      cheeky_6: -8234723368529327692
+      cheeky_7: -4447761260199615530
+      cheeky_8: -4813161907139066279
+      cheeky_9: -5830134624495772592
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

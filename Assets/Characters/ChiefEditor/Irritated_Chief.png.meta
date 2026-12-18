@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: e85d17767f72c9846989b8e537b13903
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8253694305243673560
+    second: Irritated_Chief_0
+  - first:
+      213: 2796986460739420158
+    second: Irritated_Chief_1
+  - first:
+      213: -6499348023482096815
+    second: Irritated_Chief_2
+  - first:
+      213: 7933684352073814569
+    second: Irritated_Chief_3
+  - first:
+      213: 6850143273839689583
+    second: Irritated_Chief_4
+  - first:
+      213: -7582175270939307023
+    second: Irritated_Chief_5
+  - first:
+      213: -6353806045964652000
+    second: Irritated_Chief_6
+  - first:
+      213: -1332001254964801408
+    second: Irritated_Chief_7
+  - first:
+      213: 8663034985056159919
+    second: Irritated_Chief_8
+  - first:
+      213: 9202032139956370586
+    second: Irritated_Chief_9
+  - first:
+      213: -4716560127528873476
+    second: Irritated_Chief_10
+  - first:
+      213: 7995668007228876271
+    second: Irritated_Chief_11
+  - first:
+      213: -2780268240113573513
+    second: Irritated_Chief_12
+  - first:
+      213: -1758065006156953020
+    second: Irritated_Chief_13
+  - first:
+      213: 437249124216966136
+    second: Irritated_Chief_14
+  - first:
+      213: -6270390489644049140
+    second: Irritated_Chief_15
+  - first:
+      213: -3204984725010375304
+    second: Irritated_Chief_16
+  - first:
+      213: -3037182114558032015
+    second: Irritated_Chief_17
+  - first:
+      213: 5876817217348293920
+    second: Irritated_Chief_18
+  - first:
+      213: 5477811558353085866
+    second: Irritated_Chief_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Irritated_Chief_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2047
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c494362ccf47d80800000000000000
+      internalID: -8253694305243673560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_1
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1952
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff33f1fd54e0d620800000000000000
+      internalID: 2796986460739420158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_2
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1951
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15366bc586dadc5a0800000000000000
+      internalID: -6499348023482096815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_3
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1918
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9225f6d32eb1a1e60800000000000000
+      internalID: 7933684352073814569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_4
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1776
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ffeb19309901f50800000000000000
+      internalID: 6850143273839689583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_5
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1776
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f359ee53c3b6c690800000000000000
+      internalID: -7582175270939307023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1646
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0223c8aa01fb2d7a0800000000000000
+      internalID: -6353806045964652000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1633
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080d2757ae7c38de0800000000000000
+      internalID: -1332001254964801408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1626
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8cd019b68493870800000000000000
+      internalID: 8663034985056159919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_9
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1610
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cb3d11a7f24bf70800000000000000
+      internalID: 9202032139956370586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_10
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1598
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1dedcad896b8eb0800000000000000
+      internalID: -4716560127528873476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_11
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1348
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe525d090b156fe60800000000000000
+      internalID: 7995668007228876271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_12
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1354
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771eabf14c08a69d0800000000000000
+      internalID: -2780268240113573513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_13
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 833
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a48f701391a97e0800000000000000
+      internalID: -1758065006156953020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 826
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb8d4703cb611600800000000000000
+      internalID: 437249124216966136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 801
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d57c552191bf8a0800000000000000
+      internalID: -6270390489644049140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 808
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d14339f5b9583d0800000000000000
+      internalID: -3204984725010375304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_17
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 811
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177499f55f2c9d5d0800000000000000
+      internalID: -3037182114558032015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_18
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 772
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025d1f95f16ae8150800000000000000
+      internalID: 5876817217348293920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Irritated_Chief_19
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 773
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa52a22f698150c40800000000000000
+      internalID: 5477811558353085866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Irritated_Chief_0: -8253694305243673560
+      Irritated_Chief_1: 2796986460739420158
+      Irritated_Chief_10: -4716560127528873476
+      Irritated_Chief_11: 7995668007228876271
+      Irritated_Chief_12: -2780268240113573513
+      Irritated_Chief_13: -1758065006156953020
+      Irritated_Chief_14: 437249124216966136
+      Irritated_Chief_15: -6270390489644049140
+      Irritated_Chief_16: -3204984725010375304
+      Irritated_Chief_17: -3037182114558032015
+      Irritated_Chief_18: 5876817217348293920
+      Irritated_Chief_19: 5477811558353085866
+      Irritated_Chief_2: -6499348023482096815
+      Irritated_Chief_3: 7933684352073814569
+      Irritated_Chief_4: 6850143273839689583
+      Irritated_Chief_5: -7582175270939307023
+      Irritated_Chief_6: -6353806045964652000
+      Irritated_Chief_7: -1332001254964801408
+      Irritated_Chief_8: 8663034985056159919
+      Irritated_Chief_9: 9202032139956370586
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

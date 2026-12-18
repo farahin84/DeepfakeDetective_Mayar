@@ -1,0 +1,48 @@
+
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class SceneNavigation : MonoBehaviour
+{
+    public GameObject settingsPanel;
+
+    public void GoToMainMenu()
+    {
+        SceneManager.LoadScene("MainMenu");
+    }
+
+    public void GoToGameInformation()
+    {
+        SceneManager.LoadScene("GameInformation");
+    }
+
+    public void ToggleSettings()
+    {
+        settingsPanel.SetActive(!settingsPanel.activeSelf);
+    }
+
+    public void CloseSettings()
+    {
+        settingsPanel.SetActive(false);
+    }
+
+    public void ToggleMusic(bool isOn)
+    {
+        Debug.Log("Music: " + (isOn ? "ON" : "OFF"));
+    }
+
+    public void ToggleSound(bool isOn)
+    {
+        Debug.Log("Sound Effects: " + (isOn ? "ON" : "OFF"));
+    }
+
+    public void ToggleMasterAudio(bool isOn)
+    {
+        AudioListener.volume = isOn ? 1f : 0f;
+    }
+
+    public void StartGame()
+    {
+        SceneManager.LoadScene("MayasOffice");
+    }
+}

@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: 55b0b3b88cb448e48991713cb99e8253
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3049204196450309616
+    second: Smiling_Chief_0
+  - first:
+      213: -9165313277633273307
+    second: Smiling_Chief_1
+  - first:
+      213: -7771461966849562530
+    second: Smiling_Chief_2
+  - first:
+      213: 987307339309791554
+    second: Smiling_Chief_3
+  - first:
+      213: -4266132520561607438
+    second: Smiling_Chief_4
+  - first:
+      213: -2129770541361169028
+    second: Smiling_Chief_5
+  - first:
+      213: -5660963062423084215
+    second: Smiling_Chief_6
+  - first:
+      213: 5627046195233532413
+    second: Smiling_Chief_7
+  - first:
+      213: 7700301862897080715
+    second: Smiling_Chief_8
+  - first:
+      213: 5118932224834741531
+    second: Smiling_Chief_9
+  - first:
+      213: -1814580099942629525
+    second: Smiling_Chief_10
+  - first:
+      213: 6584927266164384377
+    second: Smiling_Chief_11
+  - first:
+      213: -8129220009309214842
+    second: Smiling_Chief_12
+  - first:
+      213: 203528995225342417
+    second: Smiling_Chief_13
+  - first:
+      213: -6397281113241974981
+    second: Smiling_Chief_14
+  - first:
+      213: 3795312352350154429
+    second: Smiling_Chief_15
+  - first:
+      213: -328554329017238157
+    second: Smiling_Chief_16
+  - first:
+      213: -2634752133371397063
+    second: Smiling_Chief_17
+  - first:
+      213: 106058094947577801
+    second: Smiling_Chief_18
+  - first:
+      213: -757238069092380635
+    second: Smiling_Chief_19
+  - first:
+      213: -1614655880863875888
+    second: Smiling_Chief_20
+  - first:
+      213: 6168521248771735413
+    second: Smiling_Chief_21
+  - first:
+      213: -6515300582814978778
+    second: Smiling_Chief_22
+  - first:
+      213: 5276444211271367289
+    second: Smiling_Chief_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Smiling_Chief_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ae2fe40fc0fa5d0800000000000000
+      internalID: -3049204196450309616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1996
+        width: 145
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5226f7742244ec080800000000000000
+      internalID: -9165313277633273307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_2
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 995
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5829702488362490800000000000000
+      internalID: -7771461966849562530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_3
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 938
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24932bb4bce93bd00800000000000000
+      internalID: 987307339309791554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_4
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 901
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcfe235317abc4c0800000000000000
+      internalID: -4266132520561607438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_5
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 896
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d73150af88172e0800000000000000
+      internalID: -2129770541361169028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_6
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 901
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9432aa976183071b0800000000000000
+      internalID: -5660963062423084215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_7
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 886
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9ab9183b8471e40800000000000000
+      internalID: 5627046195233532413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_8
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 892
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8952411fb7fcda60800000000000000
+      internalID: 7700301862897080715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_9
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 881
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15239abcb91a0740800000000000000
+      internalID: 5118932224834741531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_10
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 872
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f3d6e530151d6e0800000000000000
+      internalID: -1814580099942629525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_11
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 884
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972238bc57c526b50800000000000000
+      internalID: 6584927266164384377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_12
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 878
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6876024d8753f2f80800000000000000
+      internalID: -8129220009309214842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_13
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 864
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d116e5fa8413d200800000000000000
+      internalID: 203528995225342417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_14
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 867
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3785e4c8ba4837a0800000000000000
+      internalID: -6397281113241974981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_15
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 859
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbeab7dd978aba430800000000000000
+      internalID: 3795312352350154429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_16
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 856
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37db289149db07bf0800000000000000
+      internalID: -328554329017238157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_17
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 864
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cf13be4ea7f6bd0800000000000000
+      internalID: -2634752133371397063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_18
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 871
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfa7e2864bc87100800000000000000
+      internalID: 106058094947577801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_19
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 863
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5209859fcffbd75f0800000000000000
+      internalID: -757238069092380635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_20
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 849
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcfc9af7079799e0800000000000000
+      internalID: -1614655880863875888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_21
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 849
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ffc7eb46dfa9550800000000000000
+      internalID: 6168521248771735413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_22
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 101
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62dea64b3a00595a0800000000000000
+      internalID: -6515300582814978778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smiling_Chief_23
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97afef9ed02b93940800000000000000
+      internalID: 5276444211271367289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Smiling_Chief_0: -3049204196450309616
+      Smiling_Chief_1: -9165313277633273307
+      Smiling_Chief_10: -1814580099942629525
+      Smiling_Chief_11: 6584927266164384377
+      Smiling_Chief_12: -8129220009309214842
+      Smiling_Chief_13: 203528995225342417
+      Smiling_Chief_14: -6397281113241974981
+      Smiling_Chief_15: 3795312352350154429
+      Smiling_Chief_16: -328554329017238157
+      Smiling_Chief_17: -2634752133371397063
+      Smiling_Chief_18: 106058094947577801
+      Smiling_Chief_19: -757238069092380635
+      Smiling_Chief_2: -7771461966849562530
+      Smiling_Chief_20: -1614655880863875888
+      Smiling_Chief_21: 6168521248771735413
+      Smiling_Chief_22: -6515300582814978778
+      Smiling_Chief_23: 5276444211271367289
+      Smiling_Chief_3: 987307339309791554
+      Smiling_Chief_4: -4266132520561607438
+      Smiling_Chief_5: -2129770541361169028
+      Smiling_Chief_6: -5660963062423084215
+      Smiling_Chief_7: 5627046195233532413
+      Smiling_Chief_8: 7700301862897080715
+      Smiling_Chief_9: 5118932224834741531
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
