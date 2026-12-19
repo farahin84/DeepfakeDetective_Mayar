@@ -30,7 +30,7 @@ public class FeedbackRewardManager : MonoBehaviour
     public TMP_Text floatingDeltaText;
     [Range(0, 100)] public int currentCredibility = 50;
 
-    [Header("2. Steam-Style Achievement Popup UI")]
+    [Header("2.  Achievement Popup UI")]
     public RectTransform achievementCard;
     public CanvasGroup achievementCanvasGroup;
     public Image achievementIconImage;

@@ -867,37 +867,37 @@ MonoBehaviour:
   - id: FIRST_LEAD
     title: FIRST LEAD
     description: Started investigating the leaked midnight video.
-    icon: {fileID: 0}
+    icon: {fileID: 5308684384350185864, guid: 2a04c5e93b18deb42ab6034b801dfbc9, type: 3}
     unlocked: 0
   - id: EAGLE_EYE
     title: EAGLE EYE
     description: Spotted the lip-sync mismatch in the footage.
-    icon: {fileID: 0}
+    icon: {fileID: 21300000, guid: 5dced94f589448f4f9f66b00ec7a4b4d, type: 3}
     unlocked: 0
   - id: PIXEL_DETECTIVE
     title: PIXEL DETECTIVE
     description: Detected jawline blurring and flickering anomalies.
-    icon: {fileID: 0}
+    icon: {fileID: -4781848307056491487, guid: f83b5085a14b003458db3ff83bbc8333, type: 3}
     unlocked: 0
   - id: METADATA_SLEUTH
     title: METADATA SLEUTH
     description: Cross-checked wiped EXIF data and flight records.
-    icon: {fileID: 0}
+    icon: {fileID: 5308684384350185864, guid: 2a04c5e93b18deb42ab6034b801dfbc9, type: 3}
     unlocked: 0
   - id: AIR_GAPPED
     title: AIR-GAPPED
     description: Disconnected Wi-Fi to stop the deepfake hacker trap.
-    icon: {fileID: 0}
+    icon: {fileID: -8372955975545648993, guid: 607506790be71c44cba37efb346909cf, type: 3}
     unlocked: 0
   - id: TRUST_NO_CALL
     title: VOICE OF REASON
     description: Verified the real Chief Editor on the landline.
-    icon: {fileID: 0}
+    icon: {fileID: 8730800097348430008, guid: 044e112678d4ac649a00acfb8ec0e0dc, type: 3}
     unlocked: 0
   - id: TRUTH_WINS
     title: TRUTH ALWAYS WINS
     description: Exposed the deepfake and unlocked the True Ending.
-    icon: {fileID: 0}
+    icon: {fileID: -1060140082219797943, guid: 46276caa12a946944b7c63bfaca21ceb, type: 3}
     unlocked: 0
 --- !u!223 &3952097043813557926
 Canvas:
